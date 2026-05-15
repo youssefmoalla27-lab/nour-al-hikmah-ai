@@ -1,0 +1,17 @@
+{
+  "name": "Nour Al-Hikmah",
+  "short_name": "Nour",
+  "description": "Assistant islamique francophone pour répondre avec un style respectueux sur les grands sujets de l'islam.",
+  "start_url": "./index.html?v=20260515-nour-v1",
+  "display": "standalone",
+  "background_color": "#061712",
+  "theme_color": "#0f2d24",
+  "icons": [
+    {
+      "src": "./favicon.svg?v=20260515-nour-v1",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

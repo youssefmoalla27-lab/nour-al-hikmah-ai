@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Assistant IA islamique francophone pour répondre avec un style respectueux sur la croyance, la prière, le Coran, le jeûne, la zakat, la famille et le quotidien."
+    />
+    <meta name="theme-color" content="#0f2d24" />
+    <link rel="manifest" href="./manifest.json?v=20260515-nour-v1" />
+    <link rel="icon" href="./favicon.svg?v=20260515-nour-v1" type="image/svg+xml" />
+    <link rel="stylesheet" href="./style.css?v=20260515-nour-v1" />
+    <title>Nour Al-Hikmah | Assistant islamique</title>
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero-panel panel">
+        <div class="hero-copy">
+          <p class="eyebrow">Bismillah</p>
+          <h1>Nour Al-Hikmah</h1>
+          <p class="hero-text">
+            Un assistant islamique francophone pour répondre sur les grandes questions de l'islam
+            avec un ton doux, pédagogique et respectueux, in sha' Allah.
+          </p>
+
+          <div class="hero-tags" aria-label="Thèmes couverts">
+            <span>Aqida</span>
+            <span>Salat</span>
+            <span>Coran</span>
+            <span>Jeûne</span>
+            <span>Zakat</span>
+            <span>Famille</span>
+            <span>Halal</span>
+          </div>
+        </div>
+
+        <div class="hero-side">
+          <div class="calligraphy-medallion" aria-hidden="true">
+            <span>Nur</span>
+          </div>
+
+          <div class="hero-stats">
+            <article class="stat-card">
+              <span>Réponses</span>
+              <strong>Style islamique</strong>
+            </article>
+            <article class="stat-card">
+              <span>Approche</span>
+              <strong>Prudente</strong>
+            </article>
+            <article class="stat-card">
+              <span>Usage</span>
+              <strong>Questions du quotidien</strong>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="workspace">
+        <aside class="guide-column">
+          <article class="panel side-card">
+            <p class="card-kicker">Adab</p>
+            <h2>Comment il répond</h2>
+            <p>
+              Les réponses restent respectueuses, rappellent les bases, citent des repères utiles
+              et signalent quand un cas personnel mérite une vraie fatwa locale.
+            </p>
+          </article>
+
+          <article class="panel side-card settings-card">
+            <p class="card-kicker">Réglages</p>
+            <label class="field">
+              <span>Profondeur</span>
+              <select id="answer-depth">
+                <option value="balanced" selected>Équilibrée</option>
+                <option value="short">Courte</option>
+                <option value="detailed">Développée</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Mode de prudence</span>
+              <select id="guard-level">
+                <option value="prudent" selected>Prudent</option>
+                <option value="direct">Direct</option>
+              </select>
+            </label>
+          </article>
+
+          <article class="panel side-card">
+            <div class="topics-head">
+              <div>
+                <p class="card-kicker">Questions rapides</p>
+                <h2>Thèmes majeurs</h2>
+              </div>
+              <button id="clear-chat" class="ghost-button" type="button">Effacer</button>
+            </div>
+
+            <div id="topic-grid" class="topic-grid" aria-label="Suggestions de thèmes"></div>
+          </article>
+
+          <article class="panel side-card note-card">
+            <p class="card-kicker">Rappel</p>
+            <p>
+              Pour les sujets sensibles comme le divorce, l'héritage, les contrats, la santé, la
+              violence ou les situations familiales détaillées, l'accompagnement d'un imam ou d'un
+              savant de confiance reste préférable.
+            </p>
+          </article>
+        </aside>
+
+        <section class="panel chat-panel" aria-label="Assistant islamique">
+          <header class="chat-header">
+            <div>
+              <p class="card-kicker">Assistant IA islamique</p>
+              <h2>Pose ta question</h2>
+            </div>
+            <p class="status-pill">Réponse locale et prudente</p>
+          </header>
+
+          <div id="chat-log" class="chat-log" aria-live="polite"></div>
+
+          <div class="prompt-tray">
+            <p class="card-kicker">Exemples</p>
+            <div id="prompt-bar" class="prompt-bar" aria-label="Exemples de questions"></div>
+          </div>
+
+          <form id="chat-form" class="composer" autocomplete="off">
+            <label class="composer-field" for="question-input">
+              <span class="sr-only">Ta question sur l'islam</span>
+              <textarea
+                id="question-input"
+                name="question"
+                rows="3"
+                placeholder="Exemple : Comment faire les ablutions avant la prière ?"
+              ></textarea>
+            </label>
+
+            <div class="composer-actions">
+              <p class="composer-note">
+                Style respectueux, réponses pédagogiques et rappel de prudence si nécessaire.
+              </p>
+              <button id="send-button" class="primary-button" type="submit">Répondre</button>
+            </div>
+          </form>
+        </section>
+      </section>
+    </main>
+
+    <script src="./app.js?v=20260515-nour-v1"></script>
+  </body>
+</html>
